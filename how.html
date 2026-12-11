@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How it works · o2a</title>
+<meta name="description" content="How o2a builds its indicators and how to install them on TradingView and MetaTrader 5.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:site_name" content="o2a">
+<meta property="og:title" content="How it works · o2a">
+<meta property="og:description" content="How o2a builds its indicators and how to install them on TradingView and MetaTrader 5.">
+<meta property="og:image" content="https://o2a-group.com/og-image.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141a2e">
+</head>
+<body>
+<div class="beta" role="note"><div class="wrap"><b>Beta site.</b> o2a is not offering any real services yet: nothing on this site can be bought, and no indicator, licence or support is being provided at this time.</div></div>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="o2a home">
+      <svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="25" fill="none" stroke="var(--ink)" stroke-width="7"/><path d="M32 14 V50" stroke="#e040fb" stroke-width="3" stroke-linecap="round"/><rect x="25" y="22" width="14" height="19" rx="2.5" fill="#e040fb"/></svg>
+      o2a
+    </a>
+    <nav class="links" aria-label="Sections">
+      <a href="index.html#indicators">Indicators</a>
+      <a href="machines.html">Trading Machines</a>
+      <a href="how.html">How it works</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="index.html#faq">FAQ</a>
+    </nav>
+    <a class="btn primary" href="index.html#contact">Get access</a>
+  </div>
+</header>
+<main id="top">
+
+  <section class="wrap ind-hero"><span class="eyebrow">o2a</span><h1>How it works</h1><p class="lede">How we build every indicator, and how to install it on TradingView or MetaTrader 5.</p></section>
+  <section class="band" id="method">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">How we build</span>
+        <h2>Pine is the reference. MT5 has to match it.</h2>
+        <p class="lede">Most MT5 versions of TradingView indicators are rewrites that drift. Ours start from the Pine source and are checked against it before release.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><span class="n">Step 1</span><h3>Write it in Pine</h3><p>The indicator is designed and tested on TradingView. That source is the truth every other version is measured against.</p></div>
+        <div class="step"><span class="n">Step 2</span><h3>Port it line by line</h3><p>Pine's own behaviour is copied too: how a higher-timeframe value maps to each chart bar, warm-up periods, and the 500-object drawing limits.</p></div>
+        <div class="step"><span class="n">Step 3</span><h3>Compare bar by bar</h3><p>The same window is exported from both platforms and compared value by value and signal by signal.</p></div>
+        <div class="step"><span class="n">Step 4</span><h3>Explain every gap</h3><p>A difference is released only when it is traced to the data feed, never to the logic.</p></div>
+      </div>
+      <div class="compare">
+        <table>
+          <thead><tr><th>Where TradingView and MT5 differ</th><th>What we do about it</th></tr></thead>
+          <tbody>
+            <tr><td>TradingView plots the mid price; an MT5 bar is the bid</td><td>Optional mid-price mode adds half the spread, so levels line up</td></tr>
+            <tr><td>Brokers' feeds differ by a few cents a bar, and tick volume is not traded volume</td><td>We state it in each indicator's notes; a signal right on a threshold can land one bar apart</td></tr>
+            <tr><td>Broker server clocks run on their own time zone</td><td>Session and kill-zone times are set from a server-offset input</td></tr>
+            <tr><td>MT5 objects have no transparency</td><td>Fills are blended toward your chart background, with a dark preset for black charts</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+  <section class="band" id="install">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Install</span>
+        <h2>Two minutes on either platform</h2>
+      </div>
+      <div class="two">
+        <div class="panel">
+          <h3>TradingView</h3>
+          <ol>
+            <li>Send us your TradingView username after purchase.</li>
+            <li>We grant access to the invite-only script.</li>
+            <li>Open a chart, go to <b>Indicators → Invite-only scripts</b>, and add it.</li>
+            <li>Settings are grouped by module; defaults match our published screenshots.</li>
+          </ol>
+        </div>
+        <div class="panel">
+          <h3>MetaTrader 5</h3>
+          <ol>
+            <li>Download the <code>.ex5</code> file and the preset files.</li>
+            <li>In MT5: <b>File → Open Data Folder</b>, then copy the indicator into <code>MQL5\Indicators\o2a\</code>.</li>
+            <li>Restart MT5 or refresh the Navigator, then drag the indicator onto a chart.</li>
+            <li>On a black chart, load the included <code>_dark.set</code> preset from the Inputs tab.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="logo" style="font-size:1.1rem">o2a</div>
+    <nav aria-label="Legal">
+      <a href="legal/terms.html">Terms of use</a>
+      <a href="legal/privacy.html">Privacy policy</a>
+      <a href="legal/refunds.html">Refund policy</a>
+      <a href="legal/risk.html">Risk disclaimer</a>
+    </nav>
+    <p class="risk"><b>Risk notice.</b> Trading leveraged products such as CFDs, forex and futures carries a high risk of loss and is not suitable for everyone. o2a indicators and trading machines are tools; they do not give financial advice and do not guarantee any result. Past signals, backtests and screenshots do not predict future performance.</p>
+    <p>TradingView is a trademark of TradingView, Inc. MetaTrader 5 is a trademark of MetaQuotes Ltd. o2a is not affiliated with either.</p>
+    <p>© <span class="yr">2026</span> o2a</p>
+  </div>
+</footer>
+<script>document.querySelectorAll(".yr").forEach(function (e) { e.textContent = String(new Date().getFullYear()); });</script>
+</body>
+</html>
