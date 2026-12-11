@@ -178,6 +178,12 @@ dl.mstats dd { margin: 2px 0 0; font-family: var(--f-mono); font-size: 1rem; col
 .pill.left { background: transparent; border: 1px solid var(--vwap); color: var(--vwap); }
 .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
 .tile { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: grid; gap: 6px; }
+.mt5g { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid var(--line); }
+.mt5g .bg { fill: #ffffff; } .mt5g .fr { fill: none; stroke: #9aa0a6; stroke-width: 1; }
+.mt5g .gl { stroke: #d9dde3; stroke-width: 1; stroke-dasharray: 2 3; }
+.mt5g .ax { font: 10px var(--f-mono); fill: #4a4f57; } .mt5g.big .ax { font-size: 12px; }
+.mt5g .ln { fill: none; stroke: #1565c0; stroke-width: 1.6; stroke-linejoin: round; } .mt5g.big .ln { stroke-width: 2; }
+.mt5g .hd { font: 600 10px var(--f-body); fill: #2b2f36; } .mt5g.big .hd { font-size: 13px; } .mt5g .bl { fill: #1565c0; }
 .tile b { font-family: var(--f-mono); font-size: 1.35rem; font-weight: 500; }
 .legal { max-width: 760px; display: grid; gap: 14px; padding-block: 40px 64px; }
 .legal h1 { font-size: clamp(1.9rem, 4vw, 2.6rem); font-weight: 800; }
