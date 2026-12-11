@@ -29,7 +29,7 @@
       o2a
     </a>
     <nav class="links" aria-label="Sections">
-      <a href="../index.html#indicators">Indicators</a>
+      <a href="../indicators.html">Indicators</a>
       <a href="../machines.html">Trading Machines</a>
       <a href="../how.html">How it works</a>
       <a href="../index.html#pricing">Pricing</a>
@@ -41,7 +41,7 @@
 <main id="top">
 
   <section class="wrap ind-hero">
-    <p class="crumb"><a href="../index.html#indicators">Indicators</a> / Stochastic</p>
+    <p class="crumb"><a href="../indicators.html">Indicators</a> / Stochastic</p>
     <span class="eyebrow">Oscillator · VWAP</span>
     <h1>Stochastic <span style="color:var(--muted);font-weight:600">v2.00</span></h1>
     <p class="lede">A classic Stochastic (or optional Stochastic RSI) in its own pane that fires a reversal signal when %K leaves the overbought or oversold zone. It also spots double tops and double bottoms where price pokes past the previous peak and closes back (a liquidity grab), and runs the same signals on a higher timeframe. An anchored VWAP with bands, an optional higher-timeframe swing VWAP, kill-zone shading and a status table help filter and read the signals.</p>
@@ -59,7 +59,7 @@
       <div class="block"><h2 style="font-size:1.4rem">Closed candles and repainting</h2><ul><li>HTF signals use request.security with lookahead_on on values shifted back one HTF bar ([1]), so they only use completed HTF candles and appear on the first chart bar after the HTF candle closes.</li><li>The HTF Swing VWAP uses request.security with lookahead_off and no shift: on the live chart it follows the still-forming HTF candle and can change until that candle closes.</li><li>Chart-timeframe REV and DBL signals are evaluated on every bar with no closed-bar check, so on the live (unclosed) bar a marker can appear or disappear until the bar closes.</li><li>The anchored VWAP is cumulative and updates within the live bar.</li></ul></div>
     </div>
     <div class="block"><h2 style="font-size:1.4rem">On MetaTrader 5</h2><ul><li>Two MT5 indicators share one engine file: Stoch_o2a_v200.mq5 (the pane: %K/%D, levels, pane labels, kill zones, table) and Stoch_o2a_v200_Chart.mq5 (the chart: VWAP and bands, swing VWAP, signal markers, HTF labels/lines), because an MT5 indicator draws its buffers in one window only.</li><li>MT5-only: draws the higher-timeframe candle of every HTF signal on the chart.</li><li>MT5-only: colour theme Auto / Light / Dark (Auto reads the chart background); dark-chart presets included.</li><li>MT5-only: a ±3σ VWAP band (display only, not a filter).</li><li>MT5-only: 'Add half the bar spread' option, because MT5 bars are bid prices while TradingView plots mid prices; New York time is set as server time minus an hour offset (default 7, FundingPips); chart bars calculated default 20,000; optional CSV debug dump.</li><li>The MT5 defaults are the author's live chart settings, not the Pine defaults: Overbought/Oversold 95/5, tolerance 0.2%, RSI length 5, VWAP anchor Session, liquidity band off, HTF signal timeframe 15 with alignment required, HTF Swing VWAP off, kill zones off.</li><li>README check against TradingView (XAUUSD M1): most signals land on the same bar; the differences were traced to price-feed and volume differences between brokers (tick volume vs TradingView volume moves the VWAP).</li></ul></div>
-    <div><a class="btn primary" href="../index.html#contact">Get access</a> <a class="btn ghost" href="../index.html#indicators">All indicators</a></div>
+    <div><a class="btn primary" href="../index.html#contact">Get access</a> <a class="btn ghost" href="../indicators.html">All indicators</a></div>
   </div></section>
 </main>
 <footer>

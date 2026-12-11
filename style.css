@@ -171,7 +171,29 @@ dl.sig dd { margin: 4px 0 0; color: var(--ink); }
 .beta { background: var(--band2); color: #1a1400; font-size: 0.9rem; }
 .beta .wrap { padding-block: 8px; }
 .hypo { border: 1px solid var(--band2); border-left-width: 5px; border-radius: 10px; padding: 14px 18px; background: var(--surface); }
-.mcard { grid-template-rows: auto auto 1fr auto; }
+.mcard { grid-template-rows: auto auto auto auto; align-content: start; text-decoration: none; color: var(--ink); transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+.mcard:hover { transform: translateY(-3px); border-color: var(--vwap); box-shadow: 0 12px 40px -18px var(--vwap); }
+.mcard .foot { align-items: center; justify-content: space-between; }
+.mcard .left-txt { font-family: var(--f-mono); font-size: 0.85rem; color: var(--vwap); }
+.mcard .mprice { font-family: var(--f-mono); font-weight: 600; }
+.mhead { padding-block: 40px 8px; display: grid; gap: 14px; }
+.mhead h1 { font-family: var(--f-display); font-size: clamp(2rem, 4.4vw, 3.1rem); font-weight: 800; line-height: 1.05; }
+.mtabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; padding: 6px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); margin-top: 10px; }
+.mtabs a { display: grid; gap: 2px; padding: 12px 14px; border-radius: 10px; text-decoration: none; color: var(--muted); text-align: center; }
+.mtabs a b { font-family: var(--f-display); font-size: 1.25rem; color: var(--ink); }
+.mtabs a span { font-size: 0.85rem; }
+.mtabs a[aria-selected="true"] { background: var(--vwap); color: var(--accent-ink); }
+.mtabs a[aria-selected="true"] b { color: var(--accent-ink); }
+.mbody { display: grid; gap: 24px; padding-block: 16px 64px; }
+.mgroup { display: grid; gap: 16px; }
+.mgroup[hidden] { display: none; }
+.mgroup-text { color: var(--muted); }
+.mgroup-text b { color: var(--ink); }
+.hypo-line { font-size: 0.88rem; color: var(--muted); border-left: 3px solid var(--band2); padding-left: 12px; }
+.mmore { border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; background: var(--surface); }
+.mmore summary { cursor: pointer; font-weight: 600; }
+.mmore[open] summary { margin-bottom: 16px; }
+.mcard dl.mstats { grid-template-columns: repeat(3, 1fr); }
 dl.mstats { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; }
 dl.mstats dt { font-size: 0.78rem; color: var(--muted); }
 dl.mstats dd { margin: 2px 0 0; font-family: var(--f-mono); font-size: 1rem; color: var(--ink); }

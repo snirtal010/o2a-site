@@ -29,7 +29,7 @@
       o2a
     </a>
     <nav class="links" aria-label="Sections">
-      <a href="../index.html#indicators">Indicators</a>
+      <a href="../indicators.html">Indicators</a>
       <a href="../machines.html">Trading Machines</a>
       <a href="../how.html">How it works</a>
       <a href="../index.html#pricing">Pricing</a>
@@ -41,7 +41,7 @@
 <main id="top">
 
   <section class="wrap ind-hero">
-    <p class="crumb"><a href="../index.html#indicators">Indicators</a> / Strong S&amp;R</p>
+    <p class="crumb"><a href="../indicators.html">Indicators</a> / Strong S&amp;R</p>
     <span class="eyebrow">Levels</span>
     <h1>Strong S&amp;R <span style="color:var(--muted);font-weight:600">r1.01</span></h1>
     <p class="lede">Builds a pool of price levels from swing highs and lows on a higher timeframe (and an optional second, heavier-weighted timeframe), merges nearby levels, and scores each one every time a higher-timeframe candle touches it. Scores fade over time, so old, untested levels drop out. It shows the nearest qualifying levels above and below price, with a zone band and a label showing touches and score, and always shows at least one level above and below price. Described from the MT5 port.</p>
@@ -59,7 +59,7 @@
       <div class="block"><h2 style="font-size:1.4rem">Closed candles and repainting</h2><ul><li>Emulates request.security with lookahead off: on closed chart bars the levels use the last completed HTF bar; the live chart bar sees the still-forming HTF bar (option 'Count the forming HTF bar', default on), worked on a copy, so the displayed levels can change until the HTF bar closes.</li><li>Pivots are confirmed Pivot Length HTF bars after the swing.</li><li>Level scores depend on the full history processed, and the fallback level is anchored from the start of the calculation, so results depend on how much history is loaded.</li></ul></div>
     </div>
     <div class="block"><h2 style="font-size:1.4rem">On MetaTrader 5</h2><ul><li>The Pine file htf_strong_sr.pine is a different indicator ('HTF Strong S&amp;R + ZigZag + FBO + Fib + KillZones [o2a v5.3]', with min-touch counts, ZigZags, DT/DB detection and kill zones) and was not used for this description.</li><li>MT5 defaults are the author's live TradingView chart settings (2026-10-07).</li><li>MT5-only: mid price option (bid + half spread), calculation start time or bar count (default 40,000 chart bars), option to count the forming HTF bar, optional debug print.</li><li>Zones are drawn as solid rectangles blended with the background; labels sit 3 bars to the right of the last bar (visible with MT5's chart shift on).</li></ul></div>
-    <div><a class="btn primary" href="../index.html#contact">Get access</a> <a class="btn ghost" href="../index.html#indicators">All indicators</a></div>
+    <div><a class="btn primary" href="../index.html#contact">Get access</a> <a class="btn ghost" href="../indicators.html">All indicators</a></div>
   </div></section>
 </main>
 <footer>

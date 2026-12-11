@@ -29,7 +29,7 @@
       o2a
     </a>
     <nav class="links" aria-label="Sections">
-      <a href="../index.html#indicators">Indicators</a>
+      <a href="../indicators.html">Indicators</a>
       <a href="../machines.html">Trading Machines</a>
       <a href="../how.html">How it works</a>
       <a href="../index.html#pricing">Pricing</a>
@@ -41,7 +41,7 @@
 <main id="top">
 
   <section class="wrap ind-hero">
-    <p class="crumb"><a href="../index.html#indicators">Indicators</a> / HTF Inside Bar</p>
+    <p class="crumb"><a href="../indicators.html">Indicators</a> / HTF Inside Bar</p>
     <span class="eyebrow">Price action · HTF</span>
     <h1>HTF Inside Bar <span style="color:var(--muted);font-weight:600">r1.08</span></h1>
     <p class="lede">Detects inside bars on higher-timeframe candles: a 'mother' candle followed by a smaller candle that stays within it (five definitions, including a sweep variant). Optional trend and candle filters (moving average, slope, anchored VWAP, swing VWAP, wick, body, RSI, TSI, volume) decide which patterns count. For each pattern it places a planned entry and stop, tracks the fill, three R-multiple targets and an optional trailing target, and summarises outcomes in a table. Described from the MT5 port; no Pine copy was available.</p>
@@ -59,7 +59,7 @@
       <div class="block"><h2 style="font-size:1.4rem">Closed candles and repainting</h2><ul><li>Port header: every higher timeframe (pattern, MA, slope, swing) is read as request.security with lookahead_on on [1] values, i.e. the last completed bar of that timeframe, available from the first chart bar after it closes.</li><li>Chart-timeframe series (anchored VWAP, swing AVWAP, chart ATR) are read on the last closed chart bar ([1]).</li><li>The pattern is evaluated once when a new HTF candle starts, so it appears after the inside candle has closed; order fills and outcomes are checked bar by bar on the chart timeframe; the forming chart bar is worked on a copy of the state.</li></ul></div>
     </div>
     <div class="block"><h2 style="font-size:1.4rem">On MetaTrader 5</h2><ul><li>MT5 defaults are the author's live TradingView chart settings (2026-10-08), not necessarily the Pine defaults.</li><li>MT5-only: mid price option (bid + half spread), chart bars calculated (default 20,000), warm-up history on the other timeframes, Pine-style 500-object limit, optional CSV dump.</li><li>Kill-zone times are converted from the broker server clock using the US daylight-saving rule (server UTC+3 in US summer, UTC+2 otherwise); the custom anchor is in server time; 'Fixed Ticks' uses the symbol's point size.</li><li>Transparency is emulated by blending colours with the chart background.</li></ul></div>
-    <div><a class="btn primary" href="../index.html#contact">Get access</a> <a class="btn ghost" href="../index.html#indicators">All indicators</a></div>
+    <div><a class="btn primary" href="../index.html#contact">Get access</a> <a class="btn ghost" href="../indicators.html">All indicators</a></div>
   </div></section>
 </main>
 <footer>

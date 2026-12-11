@@ -29,7 +29,7 @@
       o2a
     </a>
     <nav class="links" aria-label="Sections">
-      <a href="../index.html#indicators">Indicators</a>
+      <a href="../indicators.html">Indicators</a>
       <a href="../machines.html">Trading Machines</a>
       <a href="../how.html">How it works</a>
       <a href="../index.html#pricing">Pricing</a>
@@ -41,7 +41,7 @@
 <main id="top">
 
   <section class="wrap ind-hero">
-    <p class="crumb"><a href="../index.html#indicators">Indicators</a> / MSO MTF</p>
+    <p class="crumb"><a href="../indicators.html">Indicators</a> / MSO MTF</p>
     <span class="eyebrow">Multi-timeframe structure</span>
     <h1>MSO MTF <span style="color:var(--muted);font-weight:600">v2.16</span></h1>
     <p class="lede">Turns market structure into a 0-100 oscillator: for short-, intermediate- and long-term swing structure it measures where the close sits in the range since the last structure break, and blends the three with weights. It runs the same engine on the chart timeframe and two higher timeframes (default 15 and 60 minutes), draws break-of-structure / change-of-character lines, overbought / oversold reversal zones, big 'displacement' candles and a big-candle trend tracker, and a dashboard combines the timeframes into one confluence score.</p>
@@ -59,7 +59,7 @@
       <div class="block"><h2 style="font-size:1.4rem">Closed candles and repainting</h2><ul><li>Default 'Confirmed (no repaint)': MTF / HTF values come from request.security with lookahead_on on the previous (closed) higher-TF bar, so they change only when that candle closes.</li><li>'Live (repaints)': higher-TF values follow the forming candle and can change until it closes; the source notes a break undone and re-made inside the same candle can draw / alert twice.</li><li>The bundled alert() fires once per bar close (alert.freq_once_per_bar_close). Chart-TF structure lines and markers are evaluated on every bar, so on the live bar they can still change before it closes.</li><li>Short-term pivots are confirmed R bars later (Bars mode) or after an ATR reversal, which can take long in one-way moves.</li></ul></div>
     </div>
     
-    <div><a class="btn primary" href="../index.html#contact">Get access</a> <a class="btn ghost" href="../index.html#indicators">All indicators</a></div>
+    <div><a class="btn primary" href="../index.html#contact">Get access</a> <a class="btn ghost" href="../indicators.html">All indicators</a></div>
   </div></section>
 </main>
 <footer>

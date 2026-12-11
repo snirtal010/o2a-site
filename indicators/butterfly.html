@@ -29,7 +29,7 @@
       o2a
     </a>
     <nav class="links" aria-label="Sections">
-      <a href="../index.html#indicators">Indicators</a>
+      <a href="../indicators.html">Indicators</a>
       <a href="../machines.html">Trading Machines</a>
       <a href="../how.html">How it works</a>
       <a href="../index.html#pricing">Pricing</a>
@@ -41,7 +41,7 @@
 <main id="top">
 
   <section class="wrap ind-hero">
-    <p class="crumb"><a href="../index.html#indicators">Indicators</a> / Butterfly</p>
+    <p class="crumb"><a href="../indicators.html">Indicators</a> / Butterfly</p>
     <span class="eyebrow">Harmonic pattern</span>
     <h1>Butterfly <span style="color:var(--muted);font-weight:600">v1.00</span></h1>
     <p class="lede">Detects the five-point Butterfly harmonic pattern (X-A-B-C-D) on higher-timeframe candles that the script builds itself, and draws it on your chart. At point D it draws a Potential Reversal Zone (PRZ) split into an inner and an outer box, and fires signals when price rejects or breaks those boxes, plus optional TSI and RSI signals inside the zone. Each signal can open a tracked position with one target (TP1) and a stop, and tables summarise the signals and the last pattern's data.</p>
@@ -59,7 +59,7 @@
       <div class="block"><h2 style="font-size:1.4rem">Closed candles and repainting</h2><ul><li>HTF candles are built inside the script; a completed HTF candle is processed on the chart bar that closes it (closed-bar check), or on the first chart bar of the next HTF candle.</li><li>Swing pivots need Pivot Confirmation HTF bars to the right, so a pattern (and PAT) appears that many HTF bars after point D.</li><li>PRZ, rejection and HTF TSI/RSI signals use closed HTF candles; CTF TSI/RSI signals use closed chart bars only.</li><li>The 'Live Forming Pattern' preview includes the still-forming HTF candle and changes until it closes (by design).</li><li>Positions are the indicator's own statistics, not trades: one per signal, opened at the signal candle's close; TP1/SL checked on closed HTF candles (or every chart bar if Tracking = Chart Bars); if TP1 and SL are touched in the same candle it counts as SL.</li></ul></div>
     </div>
     <div class="block"><h2 style="font-size:1.4rem">On MetaTrader 5</h2><ul><li>MT5 defaults are the author's live chart settings: Pattern Timeframe M5, Swing Period 6, Pivot Confirmation 2, Zone Size ATR x 1.4, TP1 Mode R multiple at 2R, Bullish/Bearish colour palette.</li><li>MT5-only: mid price option (bid + half spread) because TradingView plots mid prices and MT5 bars are bid; server-clock setting (winter/summer offsets) for the Pattern Data table times.</li><li>MT5-only: automatic contrast for black charts and an automatic table theme; transparency emulated by blending with the background and overlapping fills drawn on one canvas.</li><li>MT5-only: verification CSV dump (one row per pattern, signal and position) and signal buffers for EAs.</li><li>MT5 limits handled: object text capped at 63 characters (long text is split). After a recompile the indicator reloads only on the next tick (switch timeframe at the weekend).</li><li>README check against TradingView (XAUUSD M1, pattern timeframe 5): last pattern's points, times and volume profile identical; differences traced to broker price feed (e.g. a Sunday-open spike moved a pivot).</li></ul></div>
-    <div><a class="btn primary" href="../index.html#contact">Get access</a> <a class="btn ghost" href="../index.html#indicators">All indicators</a></div>
+    <div><a class="btn primary" href="../index.html#contact">Get access</a> <a class="btn ghost" href="../indicators.html">All indicators</a></div>
   </div></section>
 </main>
 <footer>
